@@ -7,6 +7,7 @@ window.StudiengangCategoriesConfig = {
     kategorien: [
         { name: "Pflichtmodule", klasse: "pflicht" },
         { name: "Wahlmodule", klasse: "wahlmodule" },
-        { name: "Wahlpflichtmodule", klasse: "wahlpflicht" }
+        { name: "Wahlpflichtmodule", klasse: "wahlpflicht" },
+        { name: "Bachelor-Arbeit", klasse: "pflicht" }
     ]
 };

@@ -98,6 +98,13 @@ window.SpecificprogramWahlmodule = {
           modules = window[expectedVar];
         }
 
+        if (studiengang === "uzh-ethnologie" && fileName === "wahlmodule-data.js") {
+          modules = window.EthnologieWahlmoduleData || modules;
+        }
+        if (studiengang === "uzh-ethnologie" && fileName === "wahlpflichtmodule-data.js") {
+          modules = window.EthnologieWahlpflichtmoduleData || modules;
+        }
+
         // Fallback: Versuche verschiedene globale Variablen zu finden
         if (!modules) {
           const possibleVars = [
