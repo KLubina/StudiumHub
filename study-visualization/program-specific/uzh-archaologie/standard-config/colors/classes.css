@@ -1,0 +1,17 @@
+[data-studiengang="uzh-archaologie"] .modul.pflicht,
+[data-studiengang="uzh-archaologie"] .legende-item.pflicht {
+    background-color: var(--color-pflicht);
+    color: white;
+}
+
+[data-studiengang="uzh-archaologie"] .modul.wahlpflicht,
+[data-studiengang="uzh-archaologie"] .legende-item.wahlpflicht {
+    background-color: var(--color-wahlpflicht);
+    color: white;
+}
+
+[data-studiengang="uzh-archaologie"] .modul.wahlmodule,
+[data-studiengang="uzh-archaologie"] .legende-item.wahlmodule {
+    background-color: var(--color-wahl);
+    color: #222;
+}

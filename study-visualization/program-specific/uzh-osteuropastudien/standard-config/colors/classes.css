@@ -1,0 +1,17 @@
+[data-studiengang="uzh-osteuropastudien"] .modul.pflicht,
+[data-studiengang="uzh-osteuropastudien"] .legende-item.pflicht {
+    background-color: var(--color-pflicht);
+    color: white;
+}
+
+[data-studiengang="uzh-osteuropastudien"] .modul.wahlpflicht,
+[data-studiengang="uzh-osteuropastudien"] .legende-item.wahlpflicht {
+    background-color: var(--color-wahlpflicht);
+    color: white;
+}
+
+[data-studiengang="uzh-osteuropastudien"] .modul.wahlmodule,
+[data-studiengang="uzh-osteuropastudien"] .legende-item.wahlmodule {
+    background-color: var(--color-wahl);
+    color: #222;
+}

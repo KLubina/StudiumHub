@@ -30,6 +30,14 @@ const StudiengangMapping = {
   Chemieingenieurwissenschaften: { key: "eth-chab", institution: "ETH Zürich" },
 
   Geschichte: { key: "uzh-geschichte", institution: "Universität Zürich" },
+  "Osteuropastudien": {
+    key: "uzh-osteuropastudien",
+    institution: "Universität Zürich",
+  },
+  "Archäologie": {
+    key: "uzh-archaologie",
+    institution: "Universität Zürich",
+  },
   Politikwissenschaft: {
     key: "uzh-polisci",
     institution: "Universität Zürich",
