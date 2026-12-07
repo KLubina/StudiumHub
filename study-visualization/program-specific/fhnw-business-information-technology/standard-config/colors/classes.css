@@ -18,6 +18,12 @@
   color: var(--color-professional-text, white);
 }
 
+[data-studiengang="fhnw-business-information-technology"] .modul.elective,
+[data-studiengang="fhnw-business-information-technology"] .legende-item.elective {
+  background-color: var(--color-elective);
+  color: var(--color-elective-text, white);
+}
+
 [data-studiengang="fhnw-business-information-technology"] .modul.project,
 [data-studiengang="fhnw-business-information-technology"] .legende-item.project {
   background-color: var(--color-project);

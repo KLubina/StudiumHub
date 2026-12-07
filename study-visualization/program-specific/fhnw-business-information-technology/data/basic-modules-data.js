@@ -89,4 +89,139 @@ window.StudiengangModules = [
   },
 
   // #endregion 2. Semester
+
+  // #region 3. Semester
+  {
+    name: "Financial Management",
+    ects: 3,
+    standardcategory: "Professional Skills",
+    year: 2,
+    semester: 3,
+  },
+  {
+    name: "Organisational Behaviour",
+    ects: 3,
+    standardcategory: "Professional Skills",
+    year: 2,
+    semester: 3,
+  },
+  {
+    name: "Enterprise Systems",
+    ects: 3,
+    standardcategory: "Professional Skills",
+    year: 2,
+    semester: 3,
+  },
+  {
+    name: "Business Process Management",
+    ects: 6,
+    standardcategory: "Professional Skills",
+    year: 2,
+    semester: 3,
+  },
+  {
+    name: "Database Technology",
+    ects: 6,
+    standardcategory: "Programming & Software Development",
+    year: 2,
+    semester: 3,
+  },
+  {
+    name: "Elective",
+    ects: 3,
+    standardcategory: "Electives",
+    year: 2,
+    semester: 3,
+  },
+  // #endregion 3. Semester
+
+  // #region 4. Semester
+  {
+    name: "Critical Thinking and Academic Writing",
+    ects: 6,
+    standardcategory: "Professional Skills",
+    year: 2,
+    semester: 4,
+  },
+  {
+    name: "Corporate Finance Basics",
+    ects: 3,
+    standardcategory: "Professional Skills",
+    year: 2,
+    semester: 4,
+  },
+  {
+    name: "IT Project Management",
+    ects: 3,
+    standardcategory: "Professional Skills",
+    year: 2,
+    semester: 4,
+  },
+  {
+    name: "Web-based Applications",
+    ects: 6,
+    standardcategory: "Programming & Software Development",
+    year: 2,
+    semester: 4,
+  },
+  {
+    name: "Elective",
+    ects: 3,
+    standardcategory: "Elective",
+    year: 2,
+    semester: 4,
+  },
+  // #endregion 4. Semester
+
+  // #region 5. Semester
+  {
+    name: "Digital Ethics",
+    ects: 3,
+    standardcategory: "Professional Skills",
+    year: 3,
+    semester: 5,
+  },
+  {
+    name: "Digital Marketing",
+    ects: 3,
+    standardcategory: "Professional Skills",
+    year: 3,
+    semester: 5,
+  },
+  {
+    name: "Supply Chain Management",
+    ects: 3,
+    standardcategory: "Professional Skills",
+    year: 3,
+    semester: 5,
+  },
+  {
+    name: "Digital Law",
+    ects: 3,
+    standardcategory: "Professional Skills",
+    year: 3,
+    semester: 5,
+  },
+  {
+    name: "Business Intelligence",
+    ects: 6,
+    standardcategory: "Professional Skills",
+    year: 3,
+    semester: 5,
+  },
+  {
+    name: "IT Security",
+    ects: 3,
+    standardcategory: "Programming & Software Development",
+    year: 3,
+    semester: 5,
+  },
+  {
+    name: "Elective",
+    ects: 3,
+    standardcategory: "Electives",
+    year: 3,
+    semester: 5,
+  },
+  // #endregion 5. Semester
 ];

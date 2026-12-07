@@ -6,6 +6,7 @@ window.StudiengangCategoriesConfig = {
     { name: "Mathematics & Foundations", klasse: "foundations" },
     { name: "Programming & Software Development", klasse: "programming" },
     { name: "Professional Skills", klasse: "professional" },
+    { name: "Electives", klasse: "elective" },
     { name: "Final Project", klasse: "project" },
   ],
 };
